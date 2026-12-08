@@ -2,6 +2,10 @@
 
 Plateforme de quartier collaborative permettant aux résidents d'échanger des services, signer des documents numériques, rejoindre des événements locaux et communiquer via une messagerie multimédia sécurisée.
 
+<p align="center">
+  <img src="docs/preview.gif" width="720" alt="Aperçu de Hoodly">
+</p>
+
 ---
 
 ## Stack technique
